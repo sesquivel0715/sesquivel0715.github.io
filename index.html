@@ -1,0 +1,116 @@
+<!Doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stephanie Esquivel - Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-inner">
+        <div class="logo">Stephanie Esquivel</div>
+        <nav>
+          <a href="#education">Education</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="container">
+          <h1>Computer Science Information Systems Student</h1>
+          <p class="lead">
+          Hi, I'm Stephanie. I'm curious about how technology works, end to end; from the databases quietly holding 
+            everything together, to the backend logic that makes an app actually do something, to the way a system 
+            behaves once real data and real users hit it. I like picking things apart to understand why they work the 
+            way they do, and then building my own version to test that understanding!
+          </p>
+        </div>
+      </section>
+
+      <!--education -->
+      <section id="education">
+        <div class="container">
+          <h2>Education</h2>
+
+          <div class="item">
+            <div class="item-header">
+              <h3>BBachelor of Science in Computer Science &amp; Information Systems</h3>
+              <span class="date">Expected Fall 2026</span>
+            </div>
+            <div class="item-sub">California State University Bakersfield</div>
+            <p>
+              Algorithm Analysis, Theory of Computation, Software Engineering, Database Systems,
+              Advanced Databases, Data Science, Server Side Development, Programming Languages,
+              Application Development, Linux Administration.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!--projects-->
+      <section id="projects">
+        <div class="container">
+          <h2>Projects</h2>
+
+          <div class="project">
+            <div class="item-header">
+              <h3>MyBooks — Database Performance Optimization</h3>
+              <a href="https://artemis.cs.csub.edu/~mybooks/4420-Project/webpage.html" target="_blank" rel="noopener">View Here →</a>
+            </div>
+            <p>
+              Built a full-stack book tracking web application and benchmarked MySQL query
+              performance across 100,000+ rows of synthetic data. Improved keyword search
+              query time by roughly 53% by replacing <code>LIKE</code> operators with
+              <code>FULLTEXT MATCH...AGAINST</code> indexing. Tested B-tree, composite, and
+              foreign key indexing strategies — including demonstrating the "slow index"
+              effect on low-selectivity columns — and compared semi-joins (<code>IN</code>,
+              <code>EXISTS</code>) against inner joins for measurable gains in join-heavy queries.
+            </p>
+            <div class="tags"><span>MySQL</span><span>Query Optimization</span><span>Indexing</span><span>Full-Stack</span></div>
+          </div>
+
+          <div class="project">
+            <div class="item-header">
+              <h3>Bayesian Network — Asthma Probability Modeling</h3>
+            </div>
+            <p>
+              Designed and implemented three Bayesian Networks from scratch using custom
+              DAGs and conditional probability tables in Python. Modeled asthma probability
+              across 2,500+ patient records, tracking model convergence and evaluating
+              accuracy, precision, recall, and F1 score. Compared network performance under
+              different domain assumptions — general practitioner vs. allergist perspective.
+            </p>
+            <div class="tags"><span>Python</span><span>Bayesian Networks</span><span>Probabilistic Modeling</span></div>
+          </div>
+
+          <div class="project">
+            <div class="item-header">
+              <h3>Java Interpreter</h3>
+              <a href="https://github.com/czcarrizales/CMPS3500_MiniScheme_Group06/blob/main/oop/MiniScheme.java" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+            <p>
+              Building a fully functional interpreter in Java, applying core object-oriented
+              principles including encapsulation, polymorphism, inheritance, and class design.
+            </p>
+            <div class="tags"><span>Java</span><span>OOP</span><span>Language Design</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!--skills -->
+
+      <!--contact-->
+    </main>
+
+    <footer>
+      <div class="container">
+        <p> &copy; 2026 Stephanie Esquivel</p>
+      </div>
+    </footer>
+  </body>
+</html>
